@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>TechStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TechStore</h1>
+    <div class="cart">
+        Корзина: <span id="cart-count">0</span>
+    </div>
+</header>
+
+<h2>Каталог товаров</h2>
+
+<div class="products">
+
+    <div class="product">
+        <h3>Наушники</h3>
+        <p>Цена: 2500 ₽</p>
+        <button onclick="addToCart()">Купить</button>
+    </div>
+
+    <div class="product">
+        <h3>Клавиатура</h3>
+        <p>Цена: 3500 ₽</p>
+        <button onclick="addToCart()">Купить</button>
+    </div>
+
+    <div class="product">
+        <h3>Мышь</h3>
+        <p>Цена: 1500 ₽</p>
+        <button onclick="addToCart()">Купить</button>
+    </div>
+
+</div>
+
+<h2>Панель владельца</h2>
+
+<div class="admin">
+    <input id="name" placeholder="Название товара">
+    <input id="price" placeholder="Цена">
+    <button onclick="addProduct()">Добавить товар</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
